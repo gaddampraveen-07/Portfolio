@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="480" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0e7ff"/>
+      <stop offset="55%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <linearGradient id="musicGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <filter id="sh3" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#4338ca" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="480" height="300" rx="16" fill="url(#bg3)"/>
+  <circle cx="425" cy="52" r="58" fill="#a5b4fc" opacity="0.28"/>
+  <circle cx="52" cy="252" r="56" fill="#93c5fd" opacity="0.25"/>
+
+  <g filter="url(#sh3)">
+    <rect x="38" y="30" width="404" height="240" rx="16" fill="#ffffff"/>
+    <rect x="38" y="30" width="404" height="34" rx="16" fill="#f1f5ff"/>
+    <rect x="38" y="50" width="404" height="14" fill="#f1f5ff"/>
+    <circle cx="58" cy="47" r="4.5" fill="#6366f1"/>
+    <circle cx="72" cy="47" r="4.5" fill="#818cf8"/>
+    <circle cx="86" cy="47" r="4.5" fill="#a5b4fc"/>
+
+    <!-- Album Art + Note -->
+    <rect x="60" y="82" width="118" height="118" rx="16" fill="url(#musicGrad)"/>
+    <circle cx="119" cy="141" r="34" fill="#ffffff" opacity="0.16"/>
+    <path d="M113 153V124L135 120V148" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="107" cy="153" r="6" fill="#ffffff"/>
+    <circle cx="129" cy="148" r="6" fill="#ffffff"/>
+
+    <!-- Equalizer Waveform -->
+    <rect x="196" y="88" width="140" height="10" rx="5" fill="#1e293b" opacity="0.85"/>
+    <rect x="196" y="106" width="96" height="7" rx="3.5" fill="#64748b" opacity="0.65"/>
+
+    <rect x="198" y="138" width="9" height="44" rx="4.5" fill="#c7d2fe"/>
+    <rect x="215" y="126" width="9" height="56" rx="4.5" fill="#818cf8"/>
+    <rect x="232" y="144" width="9" height="38" rx="4.5" fill="#6366f1"/>
+    <rect x="249" y="120" width="9" height="62" rx="4.5" fill="#2563eb"/>
+    <rect x="266" y="132" width="9" height="50" rx="4.5" fill="#4f46e5"/>
+    <rect x="283" y="122" width="9" height="60" rx="4.5" fill="#3b82f6"/>
+    <rect x="300" y="140" width="9" height="42" rx="4.5" fill="#6366f1"/>
+    <rect x="317" y="128" width="9" height="54" rx="4.5" fill="#818cf8"/>
+    <rect x="334" y="146" width="9" height="36" rx="4.5" fill="#a5b4fc"/>
+    <rect x="351" y="134" width="9" height="48" rx="4.5" fill="#60a5fa"/>
+    <rect x="368" y="144" width="9" height="38" rx="4.5" fill="#c7d2fe"/>
+    <rect x="385" y="136" width="9" height="46" rx="4.5" fill="#93c5fd"/>
+
+    <!-- Playback Bar -->
+    <rect x="60" y="216" width="360" height="36" rx="12" fill="#f5f7ff" stroke="#e0e7ff" stroke-width="1.5"/>
+    <circle cx="88" cy="234" r="11" fill="url(#musicGrad)"/>
+    <path d="M85 229L93 234L85 239V229Z" fill="#ffffff"/>
+    <rect x="114" y="231" width="248" height="6" rx="3" fill="#dbeafe"/>
+    <rect x="114" y="231" width="155" height="6" rx="3" fill="url(#musicGrad)"/>
+    <circle cx="269" cy="234" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+  </g>
+</svg>

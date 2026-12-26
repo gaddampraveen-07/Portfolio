@@ -1,0 +1,215 @@
+/* Page layout */
+
+.contact-page {
+  padding-bottom: 50px;
+}
+
+.contact-main {
+  width: min(1150px, 92%);
+  min-height: calc(100vh - 110px);
+  margin: 0 auto;
+  padding: 30px 0 50px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-main-single {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-left {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  min-width: 0;
+}
+
+.contact-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 16px;
+  border-radius: 30px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 600;
+  animation: fadeInLeft 0.6s var(--ease-out-expo) 0.05s both;
+}
+
+.contact-left > h1 {
+  margin: 14px 0 10px;
+  color: var(--text-heading);
+  font-size: clamp(36px, 4vw, 48px);
+  line-height: 1.15;
+  letter-spacing: -1.4px;
+  text-align: left;
+  animation: fadeInLeft 0.6s var(--ease-out-expo) 0.12s both;
+}
+
+.contact-description {
+  display: block;
+  max-width: 650px;
+  margin: 0 0 28px;
+  color: var(--text-muted);
+  font-size: 17px;
+  line-height: 1.7;
+  animation: fadeInLeft 0.6s var(--ease-out-expo) 0.18s both;
+}
+
+/* Contact details and quote */
+
+.contact-left-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  gap: 32px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  gap: 14px;
+}
+
+.contact-info-card {
+  width: 100%;
+  min-height: 76px;
+  padding: 12px 18px;
+  box-sizing: border-box;
+  border: 1px solid var(--border-card);
+  border-radius: 18px;
+  background: var(--surface-card);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: inherit;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  animation: fadeUpIn 0.55s var(--ease-out-expo) both;
+  transition:
+    transform 0.25s var(--ease-out-expo),
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.contact-info-card:nth-child(1) { animation-delay: 0.16s; }
+.contact-info-card:nth-child(2) { animation-delay: 0.22s; }
+.contact-info-card:nth-child(3) { animation-delay: 0.28s; }
+.contact-info-card:nth-child(4) { animation-delay: 0.34s; }
+.contact-info-card:nth-child(5) { animation-delay: 0.4s; }
+
+.contact-info-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-subtle);
+  box-shadow: var(--shadow-hover);
+}
+
+.contact-info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  transition: transform 0.25s var(--ease-out-expo), background 0.25s ease, color 0.25s ease;
+}
+
+.contact-info-card:hover .contact-info-icon {
+  transform: scale(1.06);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.contact-info-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.contact-info-text strong {
+  color: var(--text-heading);
+  font-size: 16px;
+}
+
+.contact-info-text > span {
+  overflow-wrap: anywhere;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+/* Quote card */
+
+.contact-quote {
+  width: 100%;
+  max-width: 300px;
+  padding: 16px 18px 20px;
+  box-sizing: border-box;
+  border-radius: 26px;
+  border: 1px solid var(--border-card);
+  background: var(--quote-bg);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  animation: fadeUpIn 0.6s var(--ease-out-expo) 0.44s both;
+  transition: transform 0.3s var(--ease-out-expo), box-shadow 0.3s ease;
+}
+
+.contact-quote:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.contact-quote img {
+  display: block;
+  width: 135px;
+  height: 92px;
+  margin: 0 auto 8px;
+  object-fit: contain;
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+.contact-quote p {
+  margin: 4px 0 0;
+  color: var(--text-heading);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* Responsive */
+
+@media (max-width: 750px) {
+  .contact-main {
+    min-height: auto;
+    padding: 25px 0 40px;
+  }
+
+  .contact-left > h1 {
+    font-size: 36px;
+  }
+
+  .contact-description {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,276 @@
+.home-cont {
+    max-width: 1200px;
+    min-height: 75vh;
+    margin: 0 auto;
+    padding: 60px 7% 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.home-cont > div:first-child {
+    flex: 1;
+    max-width: 570px;
+}
+
+.home-cont > div:first-child > p:first-child {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.4;
+    padding: 0;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+    animation: fadeInLeft 0.65s var(--ease-out-expo) 0.05s both;
+}
+
+.home-cont h2 {
+    display: inline;
+    font-size: 42px;
+    font-weight: 750;
+    letter-spacing: -1.5px;
+    background: linear-gradient(125deg, var(--text-heading) 25%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.home-cont > div:first-child > p:nth-child(2) {
+    font-size: 22px;
+    font-weight: 500;
+    margin: 10px 0 15px;
+    padding: 0;
+    color: var(--accent);
+    animation: fadeInLeft 0.65s var(--ease-out-expo) 0.14s both;
+}
+
+.home-cont > div:first-child > p:nth-child(3) {
+    max-width: 440px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--text-muted);
+    padding: 0;
+    margin-bottom: 24px;
+    animation: fadeInLeft 0.65s var(--ease-out-expo) 0.22s both;
+}
+
+.home-cont > div:first-child > div:nth-child(4) {
+    animation: fadeInLeft 0.65s var(--ease-out-expo) 0.3s both;
+}
+
+.home-btn {
+    position: relative;
+    overflow: hidden;
+    background: var(--btn-dark);
+    border: 1px solid var(--btn-dark);
+    border-radius: 12px;
+    padding: 13px 25px;
+    margin: 0 0 25px;
+    width: auto;
+    min-width: 145px;
+    cursor: pointer;
+    box-shadow: var(--shadow-btn);
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s var(--ease-out-expo),
+        box-shadow 0.25s ease;
+}
+
+.home-btn::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        115deg,
+        transparent 25%,
+        rgba(255, 255, 255, 0.22) 50%,
+        transparent 75%
+    );
+    transform: translateX(-110%);
+    transition: transform 0.6s ease;
+}
+
+.home-btn:hover {
+    background: var(--btn-dark-hover);
+    border-color: var(--btn-dark-hover);
+    color: var(--btn-dark-hover-text);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-btn-hover);
+}
+
+.home-btn:hover .resume {
+    color: var(--btn-dark-hover-text);
+}
+
+.home-btn:hover::after {
+    transform: translateX(110%);
+}
+
+.resume {
+    color: var(--btn-dark-text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.home-cont > div:first-child > div:last-child {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    animation: fadeInLeft 0.65s var(--ease-out-expo) 0.38s both;
+}
+
+.home-cont > div:first-child > div:last-child a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--surface-card);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-card);
+    transition:
+        transform 0.25s var(--ease-out-expo),
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        color 0.25s ease;
+}
+
+.social-icon {
+    padding: 0;
+    margin-left: 140px;
+}
+
+.social-icon svg {
+    width: 20px;
+    height: 20px;
+    transition: transform 0.3s ease;
+}
+
+.home-cont > div:first-child > div:last-child img {
+    width: 20px;
+    height: 20px;
+    filter: var(--icon-filter);
+    transition: transform 0.3s ease;
+}
+
+.home-cont > div:first-child > div:last-child a:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    color: var(--accent);
+    box-shadow: var(--shadow-hover);
+}
+
+.home-cont > div:last-child {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeInRight 0.75s var(--ease-out-expo) 0.15s both;
+}
+
+.home-img-wrap::before {
+    content: "";
+    position: absolute;
+    width: 370px;
+    height: 370px;
+    border-radius: 50%;
+    background: var(--halo-glow);
+    z-index: 0;
+    animation: pulseHalo 5.5s ease-in-out infinite;
+}
+
+.home-img {
+    position: relative;
+    z-index: 1;
+    width: 330px;
+    height: 330px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    background: var(--img-bg);
+    border: 4px solid var(--border-card);
+    box-shadow: var(--shadow-hover);
+    animation: floatGentle 6s ease-in-out infinite;
+    transition: transform 0.35s var(--ease-out-expo), box-shadow 0.35s ease;
+}
+
+.home-img:hover {
+    box-shadow: 0 22px 48px rgba(37, 99, 235, 0.22);
+}
+
+@media (max-width: 900px) {
+    .home-cont {
+        padding: 50px 5%;
+        gap: 25px;
+    }
+
+    .home-cont h2 {
+        font-size: 34px;
+    }
+
+    .social-icon {
+        margin-left: 80px;
+    }
+
+    .home-img-wrap::before {
+        width: 300px;
+        height: 300px;
+    }
+
+    .home-img {
+        width: 270px;
+        height: 270px;
+    }
+}
+
+@media (max-width: 600px) {
+    .home-cont {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 6% 40px;
+        gap: 35px;
+    }
+
+    .home-cont > div:first-child {
+        width: 100%;
+    }
+
+    .home-cont > div:first-child > p:first-child {
+        font-size: 24px;
+    }
+
+    .home-cont h2 {
+        font-size: 30px;
+    }
+
+    .home-cont > div:first-child > p:nth-child(2) {
+        font-size: 19px;
+    }
+
+    .home-cont > div:first-child > p:nth-child(3) {
+        margin: 0 auto 22px;
+    }
+
+    .home-cont > div:first-child > div:last-child {
+        justify-content: center;
+    }
+
+    .social-icon {
+        margin-left: 0;
+    }
+
+    .home-img-wrap::before {
+        width: 280px;
+        height: 280px;
+    }
+
+    .home-img {
+        width: 250px;
+        height: 250px;
+    }
+}

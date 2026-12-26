@@ -1,0 +1,153 @@
+:root,
+[data-theme='azure'] {
+  --bg-base: #f8fbff;
+  --bg-page:
+    radial-gradient(circle at 82% 18%, rgba(208, 226, 255, 0.78) 0%, transparent 45%),
+    radial-gradient(circle at 12% 78%, rgba(219, 234, 254, 0.65) 0%, transparent 42%),
+    linear-gradient(135deg, #ffffff 0%, #f5f8ff 52%, #eaf2ff 100%);
+  --orb-1: rgba(59, 130, 246, 0.16);
+  --orb-2: rgba(99, 102, 241, 0.14);
+  --grid-dot: rgba(37, 99, 235, 0.08);
+
+  --surface-card: rgba(255, 255, 255, 0.84);
+  --surface-card-strong: rgba(255, 255, 255, 0.94);
+  --surface-subtle: #f3f7ff;
+  --surface-nav: rgba(255, 255, 255, 0.72);
+  --border-card: rgba(255, 255, 255, 0.95);
+  --border-subtle: rgba(37, 99, 235, 0.14);
+
+  --text-primary: #0f172a;
+  --text-heading: #101828;
+  --text-secondary: #475569;
+  --text-muted: #5d6e8b;
+
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-secondary: #4f46e5;
+  --accent-soft: #e1edff;
+  --accent-softer: #f0f6ff;
+  --accent-gradient: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+
+  --btn-dark: #0b111c;
+  --btn-dark-hover: #2563eb;
+  --btn-dark-text: #ffffff;
+  --btn-dark-hover-text: #ffffff;
+
+  --halo-glow: radial-gradient(ellipse, #dce9ff 0%, #eaf2ff 45%, transparent 75%);
+  --img-bg: #e4eafa;
+  --quote-bg: linear-gradient(135deg, #e5efff, #d8e8ff);
+
+  --shadow-card: 0 8px 28px rgba(37, 99, 235, 0.08);
+  --shadow-hover: 0 16px 36px rgba(37, 99, 235, 0.16);
+  --shadow-btn: 0 8px 20px rgba(15, 23, 42, 0.12);
+  --shadow-btn-hover: 0 12px 26px rgba(37, 99, 235, 0.28);
+
+  --icon-filter: none;
+  color-scheme: light;
+}
+
+[data-theme='midnight'] {
+  --bg-base: #060608;
+  --bg-page:
+    radial-gradient(circle at 82% 18%, rgba(255, 255, 255, 0.06) 0%, transparent 44%),
+    radial-gradient(circle at 14% 80%, rgba(59, 130, 246, 0.1) 0%, transparent 42%),
+    linear-gradient(135deg, #050507 0%, #0b0c10 55%, #111319 100%);
+  --orb-1: rgba(59, 130, 246, 0.12);
+  --orb-2: rgba(148, 163, 184, 0.08);
+  --grid-dot: rgba(255, 255, 255, 0.06);
+
+  --surface-card: rgba(16, 17, 22, 0.84);
+  --surface-card-strong: rgba(22, 24, 31, 0.94);
+  --surface-subtle: rgba(30, 33, 42, 0.85);
+  --surface-nav: rgba(10, 10, 14, 0.82);
+  --border-card: rgba(255, 255, 255, 0.09);
+  --border-subtle: rgba(255, 255, 255, 0.14);
+
+  --text-primary: #f4f4f5;
+  --text-heading: #ffffff;
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa;
+
+  --accent: #60a5fa;
+  --accent-hover: #3b82f6;
+  --accent-secondary: #93c5fd;
+  --accent-soft: rgba(59, 130, 246, 0.18);
+  --accent-softer: rgba(255, 255, 255, 0.08);
+  --accent-gradient: linear-gradient(135deg, #ffffff 0%, #93c5fd 100%);
+
+  --btn-dark: #ffffff;
+  --btn-dark-hover: #3b82f6;
+  --btn-dark-text: #09090b;
+  --btn-dark-hover-text: #ffffff;
+
+  --halo-glow: radial-gradient(ellipse, rgba(255, 255, 255, 0.12) 0%, rgba(59, 130, 246, 0.14) 45%, transparent 75%);
+  --img-bg: #14161d;
+  --quote-bg: linear-gradient(135deg, rgba(20, 22, 29, 0.95), rgba(12, 13, 18, 0.98));
+
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.55);
+  --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.72);
+  --shadow-btn: 0 8px 20px rgba(0, 0, 0, 0.45);
+  --shadow-btn-hover: 0 12px 28px rgba(59, 130, 246, 0.35);
+
+  --icon-filter: invert(1) brightness(1.8);
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --bg-base: #060608;
+    --bg-page:
+      radial-gradient(circle at 82% 18%, rgba(255, 255, 255, 0.06) 0%, transparent 44%),
+      radial-gradient(circle at 14% 80%, rgba(59, 130, 246, 0.1) 0%, transparent 42%),
+      linear-gradient(135deg, #050507 0%, #0b0c10 55%, #111319 100%);
+    --orb-1: rgba(59, 130, 246, 0.12);
+    --orb-2: rgba(148, 163, 184, 0.08);
+    --grid-dot: rgba(255, 255, 255, 0.06);
+
+    --surface-card: rgba(16, 17, 22, 0.84);
+    --surface-card-strong: rgba(22, 24, 31, 0.94);
+    --surface-subtle: rgba(30, 33, 42, 0.85);
+    --surface-nav: rgba(10, 10, 14, 0.82);
+    --border-card: rgba(255, 255, 255, 0.09);
+    --border-subtle: rgba(255, 255, 255, 0.14);
+
+    --text-primary: #f4f4f5;
+    --text-heading: #ffffff;
+    --text-secondary: #d4d4d8;
+    --text-muted: #a1a1aa;
+
+    --accent: #60a5fa;
+    --accent-hover: #3b82f6;
+    --accent-secondary: #93c5fd;
+    --accent-soft: rgba(59, 130, 246, 0.18);
+    --accent-softer: rgba(255, 255, 255, 0.08);
+    --accent-gradient: linear-gradient(135deg, #ffffff 0%, #93c5fd 100%);
+
+    --btn-dark: #ffffff;
+    --btn-dark-hover: #3b82f6;
+    --btn-dark-text: #09090b;
+    --btn-dark-hover-text: #ffffff;
+
+    --halo-glow: radial-gradient(ellipse, rgba(255, 255, 255, 0.12) 0%, rgba(59, 130, 246, 0.14) 45%, transparent 75%);
+    --img-bg: #14161d;
+    --quote-bg: linear-gradient(135deg, rgba(20, 22, 29, 0.95), rgba(12, 13, 18, 0.98));
+
+    --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.55);
+    --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.72);
+    --shadow-btn: 0 8px 20px rgba(0, 0, 0, 0.45);
+    --shadow-btn-hover: 0 12px 28px rgba(59, 130, 246, 0.35);
+
+    --icon-filter: invert(1) brightness(1.8);
+    color-scheme: dark;
+  }
+}
+
+:root {
+  --sans: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --heading: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  font-family: var(--sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

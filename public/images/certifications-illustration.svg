@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" fill="none">
+  <defs>
+    <linearGradient id="certHalo" x1="20" y1="20" x2="240" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="certBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="sealGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="certSh" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#1d4ed8" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <circle cx="130" cy="110" r="88" fill="url(#certHalo)"/>
+  <circle cx="48" cy="54" r="7" fill="#93c5fd"/>
+  <circle cx="212" cy="64" r="9" fill="#a5b4fc"/>
+
+  <g filter="url(#certSh)">
+    <!-- Certificate Card -->
+    <rect x="48" y="48" width="164" height="122" rx="16" fill="#ffffff" stroke="#dbeafe" stroke-width="2"/>
+    <rect x="64" y="66" width="76" height="10" rx="5" fill="url(#certBlue)"/>
+    <rect x="64" y="86" width="110" height="7" rx="3.5" fill="#cbd5e1"/>
+    <rect x="64" y="100" width="96" height="7" rx="3.5" fill="#cbd5e1"/>
+    <rect x="64" y="114" width="70" height="7" rx="3.5" fill="#e2e8f0"/>
+    <rect x="64" y="138" width="54" height="8" rx="4" fill="#93c5fd"/>
+
+    <!-- Ribbon & Seal -->
+    <path d="M164 146L156 184L172 174L188 184L180 146" fill="url(#certBlue)"/>
+    <circle cx="172" cy="134" r="24" fill="url(#sealGold)" stroke="#ffffff" stroke-width="3"/>
+    <path d="M163 134L169 140L181 128" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
